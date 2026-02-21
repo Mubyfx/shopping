@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- navbar section -->
+  <nav class="navbar navbar-expand-md navbar-dark py-3 bg-dark" id="home">
+    <div class="container">
+      <a href="#" class="navbar-brand text-light fw-bold fs-4 ">Shoprite</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar">
+        <div class="navbar-toggler-icon"></div>
+      </button>
+      <div class="collapse navbar-collapse" id="navbar">
+        <ul class="navbar-nav ms-auto">
+          <a href="#home" class="nav-link text-light px-4 border-1 border-bottom border-secondary">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#product" class="nav-link  text-light px-4 border-1 border-bottom border-secondary">Product</a>
+          </li>
+          <li class="nav-item">
+            <a href="#pricing" class="nav-link  text-light px-4 border-1 border-bottom border-secondary">Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a href="#Faq"
+              class="nav-link  text-light ps-4 border-1 border-bottom border-secondary border-bottom-md-0">FAQs</a>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link ps-4 text-light border-1 border-bottom border-secondary border-bottom-md-0 w-100 d-flex" data-bs-target="#modal" data-bs-toggle="modal">Login</button>
+
+  <div class="modal fade" id="modal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title">Login</h1>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="form-floating">
+          <input type="text" class="form-control input-group-sm mb-2" placeholder="Name" id="#name" rerquired>
+          <label for="name" class="form-label">Name</label>
+        </div>
+      <div class="form-floating">
+          <input type="password" class="form-control input-group-sm" placeholder="password" id="#password" rerquired>
+          <label for="name" class="form-label">Password</label>
+        </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-primary">Submit</button>
+        </div>
+    </div>
+  </div>
+ </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Product name -->
+  <div class="container my-4" id="product">
+    <div class="accordion w-100" id="accordion1">
+      <div class="accordion-item rounded-4">
+        <h2 class="accordion-header">
+          <button class="accordion-button py-3 fs-5 bg-secondary rounded-4 text-light" data-bs-toggle="collapse"
+            data-bs-target="#accordion">
+            Product list
+          </button>
+        </h2>
+        <div class="accordion-collapse collapse" id="accordion" data-bs-parent="#accordion1">
+          <ul class="accordion-body list-group list-group-flush ms-3">
+            <li class="list-group-item w-100 mx-auto list-group-item-action d-flex justify-content-between">
+              Phones
+              <span class="badge bg-primary rounded-pill">60</span>
+            </li>
+            <li class="list-group-item w-100 mx-auto list-group-item-action d-flex justify-content-between">
+              Power banks
+              <span class="badge bg-primary rounded-pill">50</span>
+            </li>
+            <li class="list-group-item w-100 mx-auto list-group-item-action d-flex justify-content-between">
+              Headphones & Earbuds
+              <span class="badge bg-primary rounded-pill">30</span>
+            </li>
+            <li class="list-group-item w-100 mx-auto list-group-item-action d-flex justify-content-between">
+              Cables & Earbuds
+              <span class="badge bg-primary rounded-pill">25</span>
+            </li>
+            <li class="list-group-item w-100 mx-auto list-group-item-action d-flex justify-content-between">
+              Smartwatches
+              <span class="badge bg-primary rounded-pill">33</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+      <!-- some items -->
+      <div class="container-fluid text-center" id="pricing">
+        <p class="h3 text-dark my-3 mt-5 fw-bold">Pricing plans</p>
+        <h5 class="text-secondary mb-5">Choose a pricing plan to suit you</h5>
+        <div class="row justify-content-center">
+          <div class="card col-11 col-md-5 col-lg-3 border-0 border border-1 border-primary shadow-lg mx-3 mb-4">
+            <div class="card-body">
+              <p class="card-tittle h3 my-2">
+                Samsung
+              </p>
+              <p class="card-subtitle mb-2">Samsung S26 Ultra</p>
+              <p class="display-4 fw-bold text-primary">#1.8M</p>
+              <p class="card-text">
+                The Samsung Galaxy S26 Ultra exceptional speed, advanced photography.
+              </p>
+              <button class="btn border-primary border-2 mt-2 py-2" data-bs-toggle="modal" data-bs-target="#modal2">For More Info
+                </button>
+              <div class="modal fade" id="modal2">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h3 class="modal-tittle">The Product</h3>
+                      <button class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                      <div class="h5 mb-3">Samsung Galaxy s26 Ultra</div>
+                      <div class="row">
+                        <div class="col">
+                          <img src="images/download.jpg" style="width: 100%;
+                          height: 120px;
+                          object-fit: cover;
+                          object-position: center">
+                        </div>
+                      <p class="col">
+                        Expected as Samsung’s 2026 flagship “Ultra” phone with a 6.9″ Dynamic AMOLED display and very slim bezels.
+                      </p>
+                      </div>
+                    </div>
+                    <div class="modal-footer">
+                      <button class="btn btn-secondary" data-bs-dismiss="modal">Add to Cart</button>
+                      <button class="btn btn-primary" data-bs-dismiss="modal">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card col-11 col-md-5 col-lg-3 border-0 border border-1 border-primary shadow-lg mx-3 mb-4">
+            <div class="card-body">
+              <p class="card-tittle h3 my-2">
+                Oraimo Power Bank
+              </p>
+              <p class="card-subtitle mb-2">Oraimo Traveler 12 Byte</p>
+              <p class="display-4 fw-bold text-primary">#14500</p>
+              <p class="card-text">
+                Stay connected all day with Oraimo 20,000 mAh power bank,Reliable, fast, and portable.
+              </p>
+              <a href="#" class="btn text-primary border-2 border-primary btn-lg mt-2">Buy Now</a>
+            </div>
+          </div>
+          <div class="card col-11 col-md-6 col-lg-3 border-0 border border-1 border-primary shadow-lg mx-3 mb-4">
+            <div class="card-body">
+              <p class="card-tittle h3 my-2">
+                Apple
+              </p>
+              <p class="card-subtitle mb-2">Iphone 17 pro max</p>
+              <p class="display-4 fw-bold text-primary">#1.5M</p>
+              <p class="card-text">
+                Upgrade your mobile experience with the iPhone 17 Pro Max—fast, reliable, beautifully designed
+              </p>
+              <a href="#" class="btn text-primary border-2 border-primary btn-lg mt-2 mb-2">Buy Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ -->
+
+      <div class="container my-4 text-center" id="Faq">
+        <h2 class="fw-bold text-muted mt-4">FAQs</h2>
+        <p class="fw-bold text-muted">What do Buyers ask about our product ?</p>
+    <div class="accordion w-100" id="accordion100">
+      <div class="accordion-item rounded-4 mb-3">
+        <h2 class="accordion-header">
+          <button class="accordion-button py-3 bg-secondary rounded-4 text-light" data-bs-toggle="collapse"
+            data-bs-target="#accordionfaq">
+            How good are your products?
+          </button>
+        </h2>
+        <div class="accordion-collapse collapse" id="accordionfaq" data-bs-parent="#accordion100">
+          <div class="accordion-body">
+            All our products are 100% original, high-quality, and carefully tested to ensure strong performance, durability, and long-lasting use for everyday needs.
+          </div>
+      </div>
+  </div>
+
+  <div class="accordion-item rounded-4 mb-3">
+        <h2 class="accordion-header">
+          <button class="accordion-button py-3 bg-secondary rounded-4 text-light" data-bs-toggle="collapse"
+            data-bs-target="#accordion2">
+            Do you sell genuine brands like iPhone, Samsung, and Oraimo?
+          </button>
+        </h2>
+        <div class="accordion-collapse collapse" id="accordion2" data-bs-parent="#accordion100">
+          <div class="accordion-body">
+           Yes, we only provide authentic devices and accessories from trusted brands to guarantee reliability, safety, and customer satisfaction.
+          </div>
+      </div>
+  </div>
+
+  <div class="accordion-item rounded-4 mb-3">
+        <h2 class="accordion-header">
+          <button class="accordion-button py-3 bg-secondary rounded-4 text-light" data-bs-toggle="collapse"
+            data-bs-target="#accordion3">
+           How fast is your delivery?
+          </button>
+        </h2>
+        <div class="accordion-collapse collapse" id="accordion3" data-bs-parent="#accordion100">
+          <div class="accordion-body">
+            We offer quick and reliable delivery. Orders within the city usually arrive the same day or next day, while outside locations may take a few working days depending on distance.
+          </div>
+      </div>
+  </div>
+   <div class="accordion-item rounded-4">
+        <h2 class="accordion-header">
+          <button class="accordion-button py-3 bg-secondary rounded-4 text-light" data-bs-toggle="collapse"
+            data-bs-target="#accordion4">
+           Is delivery safe and secure?
+          </button>
+        </h2>
+        <div class="accordion-collapse collapse" id="accordion4" data-bs-parent="#accordion100">
+          <div class="accordion-body">
+            Yes, all items are properly packaged and handled with care to ensure they reach you in perfect condition without damage.
+          </div>
+      </div>
+  </div>
+</div>
+</div>
+
+<div class="container text-center w-100">
+
+
+</div>
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
